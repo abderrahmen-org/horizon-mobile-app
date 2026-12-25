@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Horizon",
+    "slug": "horizon-mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
